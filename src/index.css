@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --color-emerald-primary: #176B45;
+  --color-emerald-forest: #123C2C;
+  --color-canvas: #F1F7F3;
+  --color-surface: #FFFFFF;
+  --color-emerald-soft: #DCEFE3;
+  --color-emerald-light: #EDF6F0;
+  --color-ink-main: #24352B;
+  --color-ink-secondary: #77847B;
+  --color-border-subtle: #E3EAE5;
+  --color-status-success: #267A54;
+  --color-status-error: #C34F4F;
+  --color-status-error-bg: #FCECEC;
+}
+
+@layer base {
+  html,
+  body {
+    font-family: var(--font-sans);
+    background-color: #F1F7F3;
+    color: #24352B;
+  }
+
+  button:not(:disabled),
+  a[href] {
+    cursor: pointer;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
